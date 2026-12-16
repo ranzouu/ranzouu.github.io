@@ -7,9 +7,9 @@ export interface Commit {
 }
 
 export const recentCommits: Commit[] = [
+  { repo: "ranzouu.github.io", sha: "133f878", msg: "chore: atualiza feed de commits [bot]", date: "2026-12-15T05:55:41Z" },
   { repo: "ranzouu.github.io", sha: "98ec709", msg: "chore: atualiza feed de commits [bot]", date: "2026-12-14T00:20:23Z" },
   { repo: "ranzouu.github.io", sha: "0a23c80", msg: "chore: atualiza feed de commits [bot]", date: "2026-12-13T00:45:30Z" },
-  { repo: "ranzouu.github.io", sha: "f59ffe8", msg: "chore: atualiza feed de commits [bot]", date: "2026-12-12T02:00:19Z" },
   { repo: "dashboard-vendas-financeiro", sha: "f2c3acf", msg: "docs: README profissional", date: "2026-11-03T19:44:52Z" },
   { repo: "pokevgc-cli", sha: "1879942", msg: "docs: README profissional", date: "2026-11-03T19:43:38Z" },
   { repo: "EFI-T480-ThinkPad", sha: "80fb751", msg: "input+video+cleanup: VoodooRMI/SMBus trackpad, unfairgva=0, dead kexts out", date: "2026-10-17T06:09:29Z" },
